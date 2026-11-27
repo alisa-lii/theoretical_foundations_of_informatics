@@ -2,7 +2,7 @@
 """Лабораторная работа №2"""
 
 INPUT_FILE = "lab_02/participants.txt"
-REPORT_FILE = "tournament_report.txt"
+REPORT_FILE = "lab_02/tournament_report.txt"
 
 
 def parse_line(line, line_no, used_numbers):
